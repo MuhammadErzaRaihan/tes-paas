@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4e4c1;
+            color: #333;
+        }
+        header {
+            background-color: #c8102e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .menu-section {
+            background: white;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .menu-section h2 {
+            background-color: #009246;
+            color: white;
+            padding: 15px;
+            font-size: 1.8em;
+        }
+        .menu-items {
+            padding: 20px;
+        }
+        .item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .item:last-child {
+            border-bottom: none;
+        }
+        .item-name {
+            font-weight: bold;
+            color: #c8102e;
+        }
+        .item-price {
+            color: #009246;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍝 Bella Italia 🍕</h1>
+        <p>Authentic Italian Cuisine</p>
+    </header>
+
+    <div class="container">
+        <!-- Pizza Section -->
+        <div class="menu-section">
+            <h2>🍕 Pizza</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <span class="item-name">Margherita</span>
+                    <span class="item-price">$12.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Pepperoni</span>
+                    <span class="item-price">$14.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Quattro Formaggi</span>
+                    <span class="item-price">$15.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Carbonara Pizza</span>
+                    <span class="item-price">$16.99</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pasta Section -->
+        <div class="menu-section">
+            <h2>🍝 Pasta</h2>
+            <div class="menu-items">
+                <div class="item">
+                    <span class="item-name">Spaghetti al Pomodoro</span>
+                    <span class="item-price">$10.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Fettuccine Alfredo</span>
+                    <span class="item-price">$13.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Lasagna Bolognese</span>
+                    <span class="item-price">$14.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Penne all'Arrabbiata</span>
+                    <span class="item-price">$12.99</span>
+                </div>
+                <div class="item">
+                    <span class="item-name">Ravioli Ricotta & Spinaci</span>
+                    <span class="item-price">$13.99</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Bella Italia Restaurant. Buon Appetito!</p>
+    </footer>
+</body>
+</html>
